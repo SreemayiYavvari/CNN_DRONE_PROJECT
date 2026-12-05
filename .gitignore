@@ -1,0 +1,18 @@
+# Python environments
+mavic/cnn_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Webots generated build files
+**/build/
+
+# IDE files
+.vscode/
+.idea/
